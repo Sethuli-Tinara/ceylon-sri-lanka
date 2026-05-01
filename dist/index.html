@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153f32">
+  <meta name="description" content="Find your kind of Sri Lanka. Explore island escapes, misty hills and ancient wonders, then create your own trip plan.">
+  <title>Ceylon — Find your kind of Sri Lanka</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23153f32'/%3E%3Ctext x='15' y='46' font-size='48' fill='white' font-family='Georgia'%3Ec%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <script src="script.js" defer></script>
+  <script src="enhancements.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#destinations">Skip to destinations</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Ceylon home">ceylon<span class="brand-sun" aria-hidden="true">✳</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#destinations">Destinations</a><a href="#experiences">Experiences</a><a href="#island-journal">Island journal</a><a href="#travel-notes">Travel notes</a>
+      <button class="button nav-button" data-plan>Plan a trip</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-slides" aria-roledescription="carousel" aria-label="Scenes of Sri Lanka">
+        <img class="hero-image hero-slide current" src="assets/coast.jpg" alt="An aerial view of the turquoise water and palm-fringed Secret Beach in Mirissa" fetchpriority="high" width="2000" height="1333" data-caption="MIRISSA, SRI LANKA">
+        <img class="hero-image hero-slide" src="assets/hero.jpg" alt="Sigiriya rock rising above the lush Sri Lankan forest" width="2000" height="1333" data-caption="SIGIRIYA, SRI LANKA" aria-hidden="true">
+        <img class="hero-image hero-slide" src="assets/ella.jpg" alt="A train crossing Nine Arches Bridge in Ella" width="1200" height="800" data-caption="ELLA, SRI LANKA" aria-hidden="true">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-intro">A different kind of elsewhere</p>
+        <h1 id="hero-title"><span>A little island.</span><br><em>A whole world.</em></h1>
+        <p class="hero-copy">Misty mornings. Ocean afternoons. A thousand<br class="desktop-break"> little moments that stay with you. This is Sri Lanka.</p>
+        <a class="button button-light" href="#destinations">Find your escape</a>
+      </div>
+      <div class="hero-foot"><span id="hero-location">MIRISSA, SRI LANKA</span><div class="hero-controls" role="group" aria-label="Hero slideshow controls"><button class="slide-dot active" data-slide="0" aria-label="Show Mirissa photo" aria-pressed="true"></button><button class="slide-dot" data-slide="1" aria-label="Show Sigiriya photo" aria-pressed="false"></button><button class="slide-dot" data-slide="2" aria-label="Show Ella photo" aria-pressed="false"></button><button id="slideshow-toggle" aria-label="Pause slideshow">Pause</button></div></div>
+    </section>
+    <section class="intro section-width reveal">
+      <p class="eyebrow">Small island. Endless possibilities.</p>
+      <h2>Some places you visit.<br><em>This one you feel.</em></h2>
+      <p>Follow a winding road from tea-covered hills to sunlit shores. Find ancient stories, warm welcomes, and a rhythm that asks you to slow down.</p>
+    </section>
+    <section class="destinations section-width" id="destinations" aria-labelledby="dest-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">Where will the island take you?</p><h2 id="dest-title">Find your <em>somewhere.</em></h2></div><p>One island. A different feeling<br>around every corner.</p></div>
+      <div class="filter-row reveal" role="group" aria-label="Filter destinations">
+        <button class="filter active" data-filter="all" aria-pressed="true">All escapes</button>
+        <button class="filter" data-filter="coast" aria-pressed="false">Coastal calm</button>
+        <button class="filter" data-filter="hills" aria-pressed="false">Into the hills</button>
+        <button class="filter" data-filter="culture" aria-pressed="false">Culture & wonder</button><button class="filter" data-filter="wildlife" aria-pressed="false">Wild & free</button>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <div class="destination-grid">
+        <article class="destination reveal" data-category="culture">
+          <button class="destination-open" data-place="sigiriya" aria-label="Explore Sigiriya"><div class="image-wrap"><img src="assets/hero.jpg" alt="Green forest surrounding the ancient rock fortress of Sigiriya" loading="lazy" width="800" height="1000"><span class="image-action">Discover Sigiriya</span></div><div class="destination-meta"><span>ANCIENT WONDERS</span><span>Cultural heartland</span></div><h3>Sigiriya</h3><p>Ancient stories. Extraordinary views.</p></button>
+        </article>
+        <article class="destination reveal" data-category="hills">
+          <button class="destination-open" data-place="ella" aria-label="Explore Ella"><div class="image-wrap"><img src="assets/ella.jpg" alt="A train crossing Nine Arches Bridge in the green hills of Ella" loading="lazy" width="800" height="1000"><span class="image-action">Discover Ella</span></div><div class="destination-meta"><span>THE SLOW LIFE</span><span>Hill country</span></div><h3>Ella</h3><p>Take the scenic route. Stay a little longer.</p></button>
+        </article>
+        <article class="destination reveal" data-category="coast">
+          <button class="destination-open" data-place="mirissa" aria-label="Explore Mirissa"><div class="image-wrap"><img src="assets/mirissa.jpg" alt="Palm-lined tropical coastline and ocean waves in Mirissa" loading="lazy" width="800" height="1000"><span class="image-action">Discover Mirissa</span></div><div class="destination-meta"><span>SALT IN THE AIR</span><span>South coast</span></div><h3>Mirissa</h3><p>Nowhere to rush. Nothing but blue.</p></button>
+        </article>
+        <article class="destination reveal" data-category="culture"><button class="destination-open" data-place="galle" aria-label="Explore Galle"><div class="image-wrap"><img src="assets/galle.jpg" alt="Galle lighthouse framed by tropical palms" loading="lazy" width="800" height="1000"><span class="image-action">Discover Galle</span></div><div class="destination-meta"><span>STORIES BY THE SEA</span><span>South coast</span></div><h3>Galle</h3><p>Old-world streets. A sea breeze at every turn.</p></button></article>
+        <article class="destination reveal" data-category="wildlife"><button class="destination-open" data-place="udawalawe" aria-label="Explore Udawalawe"><div class="image-wrap"><img src="assets/elephant.jpg" alt="A wild elephant in the green landscape of Udawalawe" loading="lazy" width="800" height="1000"><span class="image-action">Discover Udawalawe</span></div><div class="destination-meta"><span>THE WILDER SIDE</span><span>Udawalawe</span></div><h3>Udawalawe</h3><p>A little wonder, out in the wild.</p></button></article>
+        <article class="destination reveal" data-category="hills"><button class="destination-open" data-place="tea" aria-label="Explore tea country"><div class="image-wrap"><img src="assets/tea.jpg" alt="An aerial view of green tea fields in Sri Lanka" loading="lazy" width="800" height="1000"><span class="image-action">Discover tea country</span></div><div class="destination-meta"><span>FRESH PERSPECTIVES</span><span>Central highlands</span></div><h3>Tea country</h3><p>Rolling green hills. A slower kind of morning.</p></button></article>
+      </div>
+    </section>
+    <section class="moments section-width" aria-labelledby="moments-title"><div class="section-heading reveal"><div><p class="eyebrow">Collect moments, not miles</p><h2 id="moments-title">How do you like<br>your <em>adventure?</em></h2></div><p>Find an experience that feels like you.</p></div><div class="moment-grid"><button class="moment moment-wide reveal" data-interest="coast"><img src="assets/coast.jpg" alt="A secluded Sri Lankan beach seen from above" loading="lazy" width="1200" height="800"><span><small>BAREFOOT & CAREFREE</small><strong>Chase the coastline.</strong><span class="moment-link">Plan a coastal escape</span></span></button><button class="moment reveal" data-interest="hills"><img src="assets/tea.jpg" alt="Patterns of green tea fields on a hillside" loading="lazy" width="800" height="1000"><span><small>THE SCENIC ROUTE</small><strong>Go a little greener.</strong><span class="moment-link">Plan a hill-country escape</span></span></button></div></section>
+    <section class="experience" id="experiences">
+      <div class="experience-photo reveal"><img src="assets/ella.jpg" alt="The lush scenery and railway bridge of Ella" width="1000" height="1100" loading="lazy"></div>
+      <div class="experience-copy reveal"><p class="eyebrow">Less itinerary. More serendipity.</p><h2>Make room<br>for the <em>unexpected.</em></h2><p>A train ride through the hills. A fresh coconut by the sea. A long lunch that turns into an afternoon. Leave a little space for the island to surprise you.</p>
+        <div class="experience-list"><details open><summary>Take the long way</summary><p>Watch the hill country unfold from a train window. Make Ella your base for green views and unhurried walks.</p></details><details><summary>Taste a little of everything</summary><p>Start with hoppers, share a spread of rice and curry, and make time for a cup of Ceylon tea.</p></details><details><summary>Let the coast set the pace</summary><p>Swap a packed schedule for a morning by the water and a sunset walk along Mirissa’s shore.</p></details></div>
+      </div>
+    </section>
+    <section class="photo-journal" id="island-journal" aria-labelledby="journal-title"><div class="section-heading section-width reveal"><div><p class="eyebrow">Postcards from paradise</p><h2 id="journal-title">Wish you <em>were here.</em></h2></div><div class="gallery-controls"><button id="gallery-prev" aria-label="Show previous island photos">Previous</button><button id="gallery-next" aria-label="Show next island photos">Next</button></div></div><div class="gallery-track" tabindex="0" role="region" aria-label="Island photo carousel, scroll horizontally for more photos"><figure><img src="assets/coast.jpg" alt="Turquoise ocean meeting the tropical coast of Mirissa" loading="lazy" width="1200" height="900"><figcaption>Find your own patch of paradise.<span>Mirissa · South coast</span></figcaption></figure><figure><img src="assets/ella.jpg" alt="A train crossing a stone viaduct in the forest at Ella" loading="lazy" width="1200" height="900"><figcaption>Some journeys are the destination.<span>Ella · Hill country</span></figcaption></figure><figure><img src="assets/elephant.jpg" alt="An elephant wandering through Udawalawe" loading="lazy" width="1200" height="900"><figcaption>A walk on the wilder side.<span>Udawalawe · In the wild</span></figcaption></figure><figure><img src="assets/galle.jpg" alt="The lighthouse and palm trees of Galle" loading="lazy" width="1200" height="900"><figcaption>Stories around every corner.<span>Galle · Southern heritage</span></figcaption></figure><figure><img src="assets/tea.jpg" alt="Sri Lankan tea fields creating patterns in the landscape" loading="lazy" width="1200" height="900"><figcaption>Another shade of extraordinary.<span>Tea country · Central highlands</span></figcaption></figure></div><p class="gallery-hint section-width">Swipe, scroll, or use the controls to explore.</p></section>
+    <section class="travel-notes section-width" id="travel-notes" aria-labelledby="notes-title"><div class="reveal"><p class="eyebrow">A few things before you go</p><h2 id="notes-title">Good to <em>know.</em></h2><p>A little preparation.<br>A lot more room to enjoy the island.</p><a class="source-link" href="https://www.srilanka.travel/" target="_blank" rel="noopener">Explore the official tourism guide</a></div><div class="notes-list reveal"><details><summary>How should I plan my route?</summary><p>Choose a few bases rather than changing hotels every day. Combine the cultural heartland, hill country, and the coast if you have time. Leave space for transfers and slower days.</p></details><details><summary>What should I pack?</summary><p>Bring light clothing, sun protection, comfortable walking shoes, and a reusable bottle. Add a light layer for the hills and clothing that covers shoulders and knees for temple visits.</p></details><details><summary>How do I choose my beach?</summary><p>Pick a coast to fit your trip dates and interests. Check local weather and sea conditions before swimming or making water-activity plans.</p></details><details><summary>How can I travel thoughtfully?</summary><p>Choose local businesses, avoid single-use plastic, respect religious spaces, and enjoy wildlife from a distance. Follow park rules and your guide’s instructions.</p></details><details><summary>Can I book through this website?</summary><p>This is an independent inspiration guide. Use the planner to download a suggested route, then book transport, accommodation, and activities separately with your chosen providers.</p></details></div></section>
+    <section class="journey section-width reveal" id="journey"><div><p class="eyebrow">Your island, your way</p><h2>A good journey starts<br>with a little <em>curiosity.</em></h2></div><div><p>Hills, heritage, or a few more days by the ocean? Pick your pace and we’ll put together a starting point for your Sri Lanka story.</p><button class="button" data-plan>Create my trip plan</button><span class="small-note">A free, personal travel outline. Made here, saved by you.</span></div></section>
+  </main>
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#home">ceylon<span class="brand-sun" aria-hidden="true">✳</span></a><p>A little closer to paradise.</p><a href="#home">Back to the beginning</a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Ceylon · Independent travel inspiration</span><span>Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> · Destination reference: <a href="https://www.sltda.gov.lk/index.php/en/tourist-attractions" target="_blank" rel="noopener">Sri Lanka Tourism</a></span></div></footer>
+  <dialog id="place-dialog" class="place-dialog"><button class="close-dialog" aria-label="Close destination details">×</button><img id="place-image" src="assets/hero.jpg" alt=""><div class="dialog-body"><p class="eyebrow" id="place-category"></p><h2 id="place-title"></h2><p id="place-description"></p><h3>Make time for</h3><ul id="place-highlights"></ul><button class="button" id="plan-place">Add to my trip plan</button></div></dialog>
+  <dialog id="plan-dialog"><button class="close-dialog" aria-label="Close trip planner">×</button><div class="dialog-body"><p class="eyebrow">Let’s follow your curiosity</p><h2>Your next <em>chapter.</em></h2><form id="plan-form"><label for="trip-days">How long is your escape?</label><select id="trip-days"><option value="5">5 days — a little getaway</option><option value="7" selected>7 days — time to explore</option><option value="10">10 days — take it slow</option></select><label for="trip-style">What calls to you?</label><select id="trip-style"><option value="all">A little of everything</option><option value="culture">Heritage & culture</option><option value="hills">Hills & scenic journeys</option><option value="coast">Beach days & ocean air</option><option value="wildlife">Wildlife & nature</option></select><button class="button" type="submit">Build my island escape</button></form><div id="plan-result" hidden aria-live="polite"><h3 id="plan-result-title"></h3><p class="plan-note">A suggested route to inspire your planning. Allow for transfers, check current conditions, and arrange transport and stays separately.</p><ol id="itinerary"></ol><button class="button" id="download-plan">Download my plan</button><button class="text-button" id="edit-plan">Change my preferences</button></div></div></dialog>
+</body>
+</html>
