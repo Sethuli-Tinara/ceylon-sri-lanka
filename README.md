@@ -1,4 +1,4 @@
-# Ceylon â€” Sri Lanka travel website
+#Sri Lankan travel website
 
 A responsive travel website built with HTML, CSS, and JavaScript.
 
