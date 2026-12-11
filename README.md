@@ -23,6 +23,4 @@ Visit http://localhost:8081. No dependencies or build step are needed.
 
 See `README.txt` for photo credits, font licensing, and file descriptions.
 
-## History
 
-The owner requested a reconstructed 70-commit history dated May 1â€“21, 2026. The website was created in December 2026; these historical timestamps do not represent the actual development dates.
